@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 bitDroid
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- bitDroid: natural colorful icon, each app in its own colors -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillType="evenOdd" android:fillColor="#FFFFFFFF" android:pathData="M38.00,33.00 H70.00 A7,7 0 0 1 77.00,40.00 V70.00 A7,7 0 0 1 70.00,77.00 H38.00 A7,7 0 0 1 31.00,70.00 V40.00 A7,7 0 0 1 38.00,33.00 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFE5484D" android:pathData="M31,40 A7,7 0 0 1 38,33 H70 A7,7 0 0 1 77,40 V45 H31 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFFFFFFF" android:pathData="M40.00,39.00 a2.00,2.00 0 1,0 4.00,0 a2.00,2.00 0 1,0 -4.00,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFFFFFFF" android:pathData="M64.00,39.00 a2.00,2.00 0 1,0 4.00,0 a2.00,2.00 0 1,0 -4.00,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB9BDC7" android:pathData="M37.10,53.00 a1.90,1.90 0 1,0 3.80,0 a1.90,1.90 0 1,0 -3.80,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB9BDC7" android:pathData="M47.10,53.00 a1.90,1.90 0 1,0 3.80,0 a1.90,1.90 0 1,0 -3.80,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB9BDC7" android:pathData="M57.10,53.00 a1.90,1.90 0 1,0 3.80,0 a1.90,1.90 0 1,0 -3.80,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB9BDC7" android:pathData="M67.10,53.00 a1.90,1.90 0 1,0 3.80,0 a1.90,1.90 0 1,0 -3.80,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB9BDC7" android:pathData="M37.10,61.50 a1.90,1.90 0 1,0 3.80,0 a1.90,1.90 0 1,0 -3.80,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB9BDC7" android:pathData="M47.10,61.50 a1.90,1.90 0 1,0 3.80,0 a1.90,1.90 0 1,0 -3.80,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFE5484D" android:pathData="M54.80,61.50 a4.20,4.20 0 1,0 8.40,0 a4.20,4.20 0 1,0 -8.40,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB9BDC7" android:pathData="M67.10,61.50 a1.90,1.90 0 1,0 3.80,0 a1.90,1.90 0 1,0 -3.80,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB9BDC7" android:pathData="M37.10,70.00 a1.90,1.90 0 1,0 3.80,0 a1.90,1.90 0 1,0 -3.80,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB9BDC7" android:pathData="M47.10,70.00 a1.90,1.90 0 1,0 3.80,0 a1.90,1.90 0 1,0 -3.80,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB9BDC7" android:pathData="M57.10,70.00 a1.90,1.90 0 1,0 3.80,0 a1.90,1.90 0 1,0 -3.80,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB9BDC7" android:pathData="M67.10,70.00 a1.90,1.90 0 1,0 3.80,0 a1.90,1.90 0 1,0 -3.80,0 Z" />
+</vector>
